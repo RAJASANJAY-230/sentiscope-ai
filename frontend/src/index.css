@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. Light values are the default; .dark swaps them. */
+:root {
+  --background: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #f1f4f9;
+  --border: #e2e8f0;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --text: #111827;
+  --text-muted: #64748b;
+  --positive: #16a34a;
+  --negative: #dc2626;
+  --neutral: #d97706;
+}
+
+.dark {
+  --background: #0b0f19;
+  --surface: #111827;
+  --surface-2: #172033;
+  --border: #263244;
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --positive: #22c55e;
+  --negative: #f87171;
+  --neutral: #fbbf24;
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-background text-foreground antialiased; font-feature-settings: "cv11", "ss01"; }
+  :focus-visible { outline: none; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

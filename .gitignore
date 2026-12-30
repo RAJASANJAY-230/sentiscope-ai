@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+backend/.env
+
+# Generated ML outputs and local data (retrain / re-create locally)
+backend/artifacts/*
+!backend/artifacts/.gitkeep
+backend/metrics/*
+!backend/metrics/.gitkeep
+backend/data/*
+!backend/data/.gitkeep
+*.joblib
+*.db
+*.db-wal
+*.db-shm
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
